@@ -49,5 +49,4 @@ python -m streamlit run app.py
 3. **Run Prediction**: Click "Run Prediction" to execute the autoregressive pipeline. 
 4. **Analyze Results**: View the risk rationale, interact with the Plotly chart, and download the full forecast trace using the Export Center.
 
-## 🔗 Repository
-[Heat-Risk-Prediction-System](https://github.com/priyaahh/Heat-Risk-Prediction-System)
+
